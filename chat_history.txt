@@ -1,0 +1,14 @@
+You: hi
+Bot: Hi! Nice to meet you.
+You: can you explain what is java
+Bot: Java is a high-level object-oriented programming language.
+You: what is object-oriented programming
+Bot: An object is an instance of a class.
+You: ok bye
+Bot: Goodbye! Have a great day.
+You: bye
+Bot: Goodbye! Have a great day.
+You: what is oop
+Bot: OOP stands for Object-Oriented Programming.
+You: bye
+Bot: Goodbye! Have a great day.
